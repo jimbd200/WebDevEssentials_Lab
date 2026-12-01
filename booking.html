@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore Bangladesh with Sundarban Trails."
+    />
+    <title>Booking Inquiry | Sundarban Trails</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html"
+          ><img src="images/sundarbantrailslogo.jpg" alt="Sundarban Trails" /></a
+        ><button
+          class="menu-toggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="about.html">About</a
+          ><a href="destinations.html">Destinations</a
+          ><a href="packages.html">Packages</a><a href="booking.html">Booking</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <p class="eyebrow">Start planning</p>
+          <h1>Booking inquiry</h1>
+          <p>
+            Tell us a little about your trip. We will use these details to
+            prepare a sample estimate.
+          </p>
+        </div>
+      </section>
+      <section class="section container booking-layout">
+        <form id="bookingForm" class="form-card" novalidate>
+          <div class="form-grid">
+            <label class="full-width"
+              >Full name<input
+                type="text"
+                name="fullName"
+                id="fullName"
+                autocomplete="name"
+                required /><span class="error" id="nameError"></span></label
+            ><label
+              >Email address<input
+                type="email"
+                name="email"
+                id="bookingEmail"
+                autocomplete="email"
+                required /><span class="error" id="emailError"></span></label
+            ><label
+              >Phone number<input
+                type="tel"
+                name="phone"
+                id="phone"
+                autocomplete="tel"
+                required /><span class="error" id="phoneError"></span></label
+            ><label
+              >Travel date<input
+                type="date"
+                name="travelDate"
+                id="travelDate"
+                required /><span class="error" id="dateError"></span></label
+            ><label
+              >Number of travellers<input
+                type="number"
+                name="travelers"
+                id="travelers"
+                min="1"
+                max="30"
+                value="2"
+                required /><span
+                class="error"
+                id="travelersError"
+              ></span></label
+            ><label
+              >Destination<select name="destination" id="destination" required>
+                <option value="">Choose a destination</option>
+                <option value="cox">Cox’s Bazar</option>
+                <option value="sylhet">Sylhet</option>
+                <option value="sundarbans">Sundarbans</option>
+                <option value="bandarban">Bandarban</option>
+              </select></label
+            >
+            <fieldset class="full-width">
+              <legend>Tour type</legend>
+              <label class="choice"
+                ><input type="radio" name="tourType" value="group" checked />
+                Group tour</label
+              ><label class="choice"
+                ><input type="radio" name="tourType" value="private" /> Private
+                tour</label
+              >
+            </fieldset>
+            <fieldset class="full-width">
+              <legend>Add-ons</legend>
+              <label class="choice"
+                ><input type="checkbox" id="hotel" value="1500" /> Hotel upgrade
+                (+৳ 1,500/person)</label
+              ><label class="choice"
+                ><input type="checkbox" id="guide" value="800" /> Private guide
+                (+৳ 800/person)</label
+              >
+            </fieldset>
+            <label class="full-width"
+              >Notes<textarea
+                name="notes"
+                rows="4"
+                placeholder="Any special requests? (optional)"
+              ></textarea>
+            </label>
+          </div>
+          <div class="form-actions">
+            <button class="button button-primary" type="submit">
+              Submit inquiry</button
+            ><button class="button button-outline" type="reset">
+              Reset form
+            </button>
+          </div>
+          <p id="bookingMessage" class="form-message" role="status"></p>
+        </form>
+        <aside class="estimate-card">
+          <p class="eyebrow">Live estimate</p>
+          <h2>Your trip cost</h2>
+          <p>Base price <span id="baseCost">৳ 0</span></p>
+          <p>Add-ons <span id="addonCost">৳ 0</span></p>
+          <p>Subtotal <span id="subtotal">৳ 0</span></p>
+          <p>Group discount <span id="discount">− ৳ 0</span></p>
+          <div class="estimate-total">
+            <span>Estimated total</span><strong id="finalCost">৳ 0</strong>
+          </div>
+          <small
+            >10% discount applies to 5 or more travellers. Sample prices
+            only.</small
+          >
+        </aside>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="index.html"
+            ><img src="images/sundarbantrailslogo.jpg" alt="Sundarban Trails" /></a
+          >
+          <p>Discover Bangladesh, one journey at a time.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <a href="destinations.html">Destinations</a
+          ><a href="packages.html">Packages &amp; pricing</a
+          ><a href="booking.html">Send a booking inquiry</a>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Dhaka, Bangladesh</p>
+          <p>hello@sundarbantrails.example</p>
+          <p>+880 1700-000000</p>
+        </div>
+      </div>
+    </footer>
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+      ↑
+    </button>
+    <script src="app.js"></script>
+  </body>
+</html>

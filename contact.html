@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore Bangladesh with Sundarban Trails."
+    />
+    <title>Contact Us | Sundarban Trails</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html"
+          ><img src="images/sundarbantrailslogo.jpg" alt="Sundarban Trails" /></a
+        ><button
+          class="menu-toggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="about.html">About</a
+          ><a href="destinations.html">Destinations</a
+          ><a href="packages.html">Packages</a><a href="booking.html">Booking</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <p class="eyebrow">We are happy to help</p>
+          <h1>Contact Sundarban Trails</h1>
+          <p>Ask a question or send us your travel idea.</p>
+        </div>
+      </section>
+      <section class="section container contact-layout">
+        <div>
+          <div class="contact-info">
+            <h2>Visit or call us</h2>
+            <p><b>Office:</b> Dhaka, Bangladesh</p>
+            <p><b>Email:</b> hello@sundarbantrails.example</p>
+            <p><b>Phone:</b> +880 1700-000000</p>
+            <p><b>Hours:</b> Sunday–Thursday, 9:00 AM–5:00 PM</p>
+          </div>
+          <h2 class="top-space">Frequently asked questions</h2>
+          <div class="faq-list">
+            <details>
+              <summary>How do I request a booking?</summary>
+              <p>
+                Choose a package and complete the booking inquiry form. This
+                prototype displays a confirmation only; it does not take
+                payment.
+              </p>
+            </details>
+            <details>
+              <summary>Are the prices final?</summary>
+              <p>
+                No. Prices shown are sample amounts for the student project and
+                would be confirmed by the agency.
+              </p>
+            </details>
+            <details>
+              <summary>Can I travel with a group?</summary>
+              <p>
+                Yes. The sample estimator applies a 10% discount for five or
+                more travellers.
+              </p>
+            </details>
+            <details>
+              <summary>What should I bring?</summary>
+              <p>
+                Bring comfortable clothing, personal essentials and any items
+                recommended by your local guide.
+              </p>
+            </details>
+          </div>
+        </div>
+        <form id="contactForm" class="form-card" novalidate>
+          <h2>Send a message</h2>
+          <label
+            >Your name<input type="text" id="contactName" required /><span
+              class="error"
+              id="contactNameError"
+            ></span></label
+          ><label
+            >Email address<input type="email" id="contactEmail" required /><span
+              class="error"
+              id="contactEmailError"
+            ></span></label
+          ><label
+            >Subject<input type="text" id="contactSubject" required /><span
+              class="error"
+              id="contactSubjectError"
+            ></span></label
+          ><label
+            >Message<textarea id="contactMessage" rows="5" required></textarea
+            ><span class="error" id="contactMessageError"></span></label
+          ><button class="button button-primary" type="submit">
+            Send message
+          </button>
+          <p id="contactStatus" class="form-message" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="index.html"
+            ><img src="images/sundarbantrailslogo.jpg" alt="Sundarban Trails" /></a
+          >
+          <p>Discover Bangladesh, one journey at a time.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <a href="destinations.html">Destinations</a
+          ><a href="packages.html">Packages &amp; pricing</a
+          ><a href="booking.html">Send a booking inquiry</a>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Dhaka, Bangladesh</p>
+          <p>hello@sundarbantrails.example</p>
+          <p>+880 1700-000000</p>
+        </div>
+      </div>
+    </footer>
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+      ↑
+    </button>
+    <script src="app.js"></script>
+  </body>
+</html>
